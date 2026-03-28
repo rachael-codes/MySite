@@ -1,0 +1,74 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: blue;
+    color: white;
+}
+nav a{
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+    background-color: aqua;
+}
+button{
+    padding: 10px 20px;
+    border: none;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.about{
+    padding: 60px 20px;
+    background-color: blue;
+}
+
+.about-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-image img{
+    width: 250px;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+.about-text{
+    flex: 1;
+}
+
+.features{
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.features-container{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 40px auto 0;
+}
+
+.feature-card{
+    background-color: gray;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+}
